@@ -1,19 +1,106 @@
-const tintColorLight = '#2f95dc';
-const tintColorDark = '#fff';
-
-export default {
-  light: {
-    text: '#000',
-    background: '#fff',
-    tint: tintColorLight,
-    tabIconDefault: '#ccc',
-    tabIconSelected: tintColorLight,
+// App Colors
+export const Colors = {
+  primary: {
+    50: '#EFF6FF',
+    100: '#DBEAFE',
+    200: '#BFDBFE',
+    300: '#93C5FD',
+    400: '#60A5FA',
+    500: '#3B82F6',
+    600: '#2563EB',
+    700: '#1D4ED8',
+    800: '#1E40AF',
+    900: '#1E3A8A',
   },
-  dark: {
-    text: '#fff',
-    background: '#000',
-    tint: tintColorDark,
-    tabIconDefault: '#ccc',
-    tabIconSelected: tintColorDark,
+  success: {
+    50: '#ECFDF5',
+    100: '#D1FAE5',
+    200: '#A7F3D0',
+    300: '#6EE7B7',
+    400: '#34D399',
+    500: '#10B981',
+    600: '#059669',
+    700: '#047857',
+    800: '#065F46',
+    900: '#064E3B',
   },
+  warning: {
+    50: '#FFFBEB',
+    100: '#FEF3C7',
+    200: '#FDE68A',
+    300: '#FCD34D',
+    400: '#FBBF24',
+    500: '#F59E0B',
+    600: '#D97706',
+    700: '#B45309',
+    800: '#92400E',
+    900: '#78350F',
+  },
+  danger: {
+    50: '#FEF2F2',
+    100: '#FEE2E2',
+    200: '#FECACA',
+    300: '#FCA5A5',
+    400: '#F87171',
+    500: '#EF4444',
+    600: '#DC2626',
+    700: '#B91C1C',
+    800: '#991B1B',
+    900: '#7F1D1D',
+  },
+  surface: {
+    50: '#F9FAFB',
+    100: '#F3F4F6',
+    200: '#E5E7EB',
+    300: '#D1D5DB',
+    400: '#9CA3AF',
+    500: '#6B7280',
+    600: '#4B5563',
+    700: '#374151',
+    800: '#1F2937',
+    900: '#111827',
+  },
+  white: '#FFFFFF',
+  black: '#000000',
+  transparent: 'transparent',
 };
+
+// Light theme colors
+export const LightTheme = {
+  background: Colors.white,
+  surface: Colors.surface[50],
+  surfaceVariant: Colors.surface[100],
+  text: Colors.surface[900],
+  textSecondary: Colors.surface[500],
+  textMuted: Colors.surface[400],
+  border: Colors.surface[200],
+  primary: Colors.primary[500],
+  primaryLight: Colors.primary[100],
+  success: Colors.success[500],
+  successLight: Colors.success[100],
+  warning: Colors.warning[500],
+  warningLight: Colors.warning[100],
+  danger: Colors.danger[500],
+  dangerLight: Colors.danger[100],
+};
+
+// Dark theme colors
+export const DarkTheme = {
+  background: Colors.surface[900],
+  surface: Colors.surface[800],
+  surfaceVariant: Colors.surface[700],
+  text: Colors.white,
+  textSecondary: Colors.surface[300],
+  textMuted: Colors.surface[400],
+  border: Colors.surface[600],
+  primary: Colors.primary[400],
+  primaryLight: Colors.primary[900],
+  success: Colors.success[400],
+  successLight: Colors.success[900],
+  warning: Colors.warning[400],
+  warningLight: Colors.warning[900],
+  danger: Colors.danger[400],
+  dangerLight: Colors.danger[900],
+};
+
+export default Colors;
